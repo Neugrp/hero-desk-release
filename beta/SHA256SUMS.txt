@@ -1,2 +1,2 @@
-f761e0c744a34c3dbbca54bbe87a8c9d38fe483d18bbb7349a8b60be3a066c37  Hero-beta.exe
-815026b1f07a7a72a86372bb05afb68fd5c5067bde5bbbff0038acfaa6f89726  Hero-beta.apk
+c33d8a1260777b459cbc2bb3666b20371e2ea05769fcab809ef7c3a71fda3e05  Hero-beta.exe
+8754a5f98f89ddadaa368bde1afba4feaf54b90d56fffea2cfdd9162936d49bf  Hero-beta.apk
