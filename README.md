@@ -11,15 +11,15 @@ Also at the [download page](https://hero-link.hero-remote.workers.dev/get/). `SH
 
 ## Beta · النسخة التجريبية
 
-New things first, for trying out. Hero offers them only when «Trial versions (beta)» is on in its settings.
+New things first, for trying out. Hero fetches them by itself.
 
 | File | Version | For |
 |---|---|---|
-| [Hero-beta.exe](https://github.com/Neugrp/hero-desk-release/raw/main/beta/Hero-beta.exe) | 0.12.4 beta | Windows 10 and 11 |
-| [Hero-beta.apk](https://github.com/Neugrp/hero-desk-release/raw/main/beta/Hero-beta.apk) | 0.8.4 beta | Android 10 and later, arm64 |
+| [Hero-beta.exe](https://github.com/Neugrp/hero-desk-release/raw/main/beta/Hero-beta.exe) | 0.12.5 beta | Windows 10 and 11 |
+| [Hero-beta.apk](https://github.com/Neugrp/hero-desk-release/raw/main/beta/Hero-beta.apk) | 0.8.5 beta | Android 10 and later, arm64 |
 
 <div dir="rtl">
 
-حمّل الملف المناسب لجهازك وافتحه. بعدها يصلك كل تحديث من هيرو نفسه. لتصلك النسخ التجريبية، فعّل «النسخ التجريبية (بيتا)» في الإعدادات. تحل التجريبية محل المستقرة على الجهاز نفسه، ويبقى رقمك وأجهزتك كما هي.
+حمّل الملف المناسب لجهازك وافتحه. بعدها يصلك كل تحديث من هيرو نفسه. وتصلك النسخ التجريبية تلقائيًا أيضًا. تحل التجريبية محل المستقرة على الجهاز نفسه، ويبقى رقمك وأجهزتك كما هي.
 
 </div>
